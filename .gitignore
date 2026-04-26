@@ -1,11 +1,14 @@
+# Virtual env
 venv/
+
+# Python
 __pycache__/
 *.pyc
+
+# MLflow
 mlruns/
 mlflow.db
-/metrics.json
 mlartifacts/
-mlflow.db
-mlartifacts/
-mlflow.db
-mlruns/
+
+# Outputs
+metrics.json
