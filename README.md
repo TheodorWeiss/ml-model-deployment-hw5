@@ -27,6 +27,10 @@ dvc pull
 dvc repro
 ```
 
+#### Инициализация DVC
+
+![DVC init](DVC%20installed.png)
+
 ### 3. Запуск MLflow
 
 ```bash
