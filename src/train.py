@@ -4,9 +4,11 @@ import os
 import joblib
 import pandas as pd
 import yaml
+import mlflow
 from sklearn.ensemble import RandomForestClassifier
 from sklearn.metrics import accuracy_score
 
+mlflow.set_tracking_uri("http://127.0.0.1:5000")
 
 def main():
     with open("params.yaml") as f:
@@ -24,23 +26,28 @@ def main():
     X_test = test.drop("target", axis=1)
     y_test = test["target"]
 
-    model = RandomForestClassifier(
-        n_estimators=n_estimators,
-        random_state=random_state
-    )
-    model.fit(X_train, y_train)
+    with mlflow.start_run():
 
-    preds = model.predict(X_test)
-    acc = accuracy_score(y_test, preds)
+        model = RandomForestClassifier(
+            n_estimators=n_estimators,
+            random_state=random_state
+        )
+        model.fit(X_train, y_train)
 
-    print(f"Accuracy: {acc}")
+        preds = model.predict(X_test)
+        acc = accuracy_score(y_test, preds)
 
-    os.makedirs("models", exist_ok=True)
-    joblib.dump(model, "models/model.pkl")
+        print(f"Accuracy: {acc}")
 
-    metrics = {"accuracy": acc}
-    with open("metrics.json", "w") as f:
-        json.dump(metrics, f)
+        os.makedirs("models", exist_ok=True)
+        joblib.dump(model, "models/model.pkl")
+
+        # MLflow логирование
+        mlflow.log_param("n_estimators", n_estimators)
+        mlflow.log_param("random_state", random_state)
+        mlflow.log_metric("accuracy", acc)
+
+        mlflow.log_artifact("models/model.pkl")
 
 
 if __name__ == "__main__":
