@@ -1,0 +1,34 @@
+
+Q
+1
+irisIris flower entity"iris_idJfeature_repo
+Æå¸Ï¨ˆš—Æå¸Ï¨ˆš—
+C
+#
+__dummy"
+__dummy_idJfeature_repo
+Æå¸Ïè¢¦—Æå¸Ïè¢¦—1"$9c627801-9304-4460-905d-2a33e5e1ca94*Æå¸ÏèúÜ—2Ì
+«
+iris_featuresfeature_repoiris"
+sepal_length"
+sepal_width"
+petal_length"
+petal_width2€£:¡event_timestampZdata/iris_features.parquetŠ1feast.infra.offline_stores.file_source.FileSource¢data/iris_features.parquet’Æå¸Ïøùßƒ"Æå¸Ï°î…—@b
+iris_id’latest
+Æå¸ÏøÏ±—Æå¸ÏøÏ±—Rú
+÷
+,feast.infra.online_stores.sqlite.SqliteTable"Æ
+§C:\Users\Theodor\ĞœĞ°Ğ³Ğ¸ÑÑ‚Ñ€Ğ°Ñ‚ÑƒÑ€Ğ° ĞœĞ¤Ğ¢Ğ˜\Ğ Ğ°Ğ·Ğ²ĞµÑ€Ñ‚Ñ‹Ğ²Ğ°Ğ½Ğ¸Ğµ ML Ğ¼Ğ¾Ğ´ĞµĞ»ĞµĞ¹\ml-model-deployment-hw5\feature_store\feature_repo\data\online_store.dbfeature_repo_iris_featuresb°event_timestampZdata/iris_features.parquetŠ1feast.infra.offline_stores.file_source.FileSource¢data/iris_features.parquetªfeature_repo’Æå¸Ïøùßƒ"Æå¸Ï°î…—Š.
+
+feature_repo
+Æå¸ÏàÛ¿„Æå¸ÏàÛ¿„’±
+®
+iris_featuresfeature_repo"feature_view*Ì
+«
+iris_featuresfeature_repoiris"
+sepal_length"
+sepal_width"
+petal_length"
+petal_width2€£:¡event_timestampZdata/iris_features.parquetŠ1feast.infra.offline_stores.file_source.FileSource¢data/iris_features.parquet’Æå¸Ïøùßƒ"Æå¸Ï°î…—@b
+iris_id’latest
+Æå¸ÏøÏ±—Æå¸ÏøÏ±—2Æå¸Ï¸®Ñ—B$f20b4391-8904-401c-bab0-8dfb90c4ad28
