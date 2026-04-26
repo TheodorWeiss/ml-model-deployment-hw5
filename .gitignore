@@ -6,3 +6,6 @@ mlflow.db
 /metrics.json
 mlartifacts/
 mlflow.db
+mlartifacts/
+mlflow.db
+mlruns/
