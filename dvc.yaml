@@ -3,6 +3,10 @@ stages:
     cmd: python src/prepare.py
     deps:
       - src/prepare.py
+      - params.yaml
+    params:
+      - prepare.test_size
+      - prepare.random_state
     outs:
       - data/processed/train.csv
       - data/processed/test.csv
@@ -13,6 +17,10 @@ stages:
       - src/train.py
       - data/processed/train.csv
       - data/processed/test.csv
+      - params.yaml
+    params:
+      - train.n_estimators
+      - train.random_state
     outs:
       - models/model.pkl
     metrics:

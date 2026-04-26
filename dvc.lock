@@ -3,10 +3,18 @@ stages:
   prepare:
     cmd: python src/prepare.py
     deps:
+    - path: params.yaml
+      hash: md5
+      md5: 346c8a42ea845cd631cd675d416b01ba
+      size: 126
     - path: src/prepare.py
       hash: md5
-      md5: e2001652a2f38af9eb66ce5262897a0d
-      size: 883
+      md5: 29f4097b8df43e129a47f3ce2f53b5ec
+      size: 1129
+    params:
+      params.yaml:
+        prepare.random_state: 42
+        prepare.test_size: 0.2
     outs:
     - path: data/processed/test.csv
       hash: md5
@@ -27,10 +35,18 @@ stages:
       hash: md5
       md5: 2471b196482f8756104a193f2497d1e5
       size: 2358
+    - path: params.yaml
+      hash: md5
+      md5: 346c8a42ea845cd631cd675d416b01ba
+      size: 126
     - path: src/train.py
       hash: md5
-      md5: 5af566b8f5cf25098e03390e9d73b8b6
-      size: 1101
+      md5: 7d12099c344fb4ccbb5c87637eaf3cef
+      size: 1122
+    params:
+      params.yaml:
+        train.n_estimators: 100
+        train.random_state: 42
     outs:
     - path: metrics.json
       hash: md5

@@ -2,6 +2,7 @@ import os
 import pandas as pd
 from sklearn.datasets import load_iris
 from sklearn.model_selection import train_test_split
+import yaml
 
 
 def main():
@@ -16,11 +17,18 @@ def main():
     # сохраняем raw
     df.to_csv("data/raw/data.csv", index=False)
 
+    # читаем параметры
+    with open("params.yaml") as f:
+        params = yaml.safe_load(f)
+
+    test_size = params["prepare"]["test_size"]
+    random_state = params["prepare"]["random_state"]
+
     # split
     train, test = train_test_split(
         df,
-        test_size=0.2,
-        random_state=42,
+        test_size=test_size,
+        random_state=random_state,
         stratify=df["target"]
     )
 
