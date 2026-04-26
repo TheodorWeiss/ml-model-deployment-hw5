@@ -12,3 +12,6 @@ mlartifacts/
 
 # Outputs
 metrics.json
+
+feature_store/**/data/*.db
+feature_store/**/data/*.parquet
